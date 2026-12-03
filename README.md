@@ -4,7 +4,7 @@
 
 ## التحميل
 
-**[حمّل البرنامج من هنا](https://github.com/Amali-Lab/salati-releases/raw/main/Salati-Setup-1.1.2.exe)** (الإصدار ١.١.٢)، ثم شغّل الملف.
+**[حمّل البرنامج من هنا](https://github.com/Amali-Lab/salati-releases/raw/main/Salati-Setup-1.1.3.exe)** (الإصدار ١.١.٣)، ثم شغّل الملف.
 
 إذا طلعت رسالة ويندوز الزرقاء اضغط **More info** ثم **Run anyway**.
 
